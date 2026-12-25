@@ -1,0 +1,18 @@
+# Flutter
+gym_app/.dart_tool/
+gym_app/.idea/
+gym_app/.vscode/
+gym_app/build/
+gym_app/.flutter-plugins
+gym_app/.flutter-plugins-dependencies
+gym_app/.packages
+gym_app/.pub-cache/
+gym_app/.pub/
+gym_app/coverage/
+gym_app/.env
+# Supabase local
+supabase/.branches
+supabase/.temp
+# OS
+.DS_Store
+*.log
